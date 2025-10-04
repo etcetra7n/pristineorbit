@@ -8,9 +8,8 @@ import About from "@/pages/About";
 import Mission from "@/pages/Mission";
 import Contact from "@/pages/Contact";
 import Newsroom from "@/pages/Newsroom";
+import TechnologyPage from "@/pages/Technology";
 import NotFound from "@/pages/not-found";
-
-import ScrollToTop from "@/components/ScrollToTop";
 
 function Router() {
   return (
@@ -20,6 +19,7 @@ function Router() {
       <Route path="/mission" component={Mission} />
       <Route path="/contact" component={Contact} />
       <Route path="/newsroom" component={Newsroom} />
+      <Route path="/technology" component={TechnologyPage} />
       <Route component={NotFound} />
     </Switch>
   );
@@ -30,8 +30,7 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
-  <ScrollToTop />
-  <Router />
+        <Router />
       </TooltipProvider>
     </QueryClientProvider>
   );
