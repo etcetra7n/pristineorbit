@@ -31,9 +31,16 @@ export default function Hero() {
               className="bg-background/10 backdrop-blur-sm border-background/20 text-primary-foreground hover:bg-background/20"
               data-testid="button-explore-services"
             >
-              <Link href="/services">
+              <a
+                href="#services"
+                onClick={e => {
+                  e.preventDefault();
+                  const el = document.getElementById('services');
+                  if (el) el.scrollIntoView({ behavior: 'smooth' });
+                }}
+              >
                 Explore Our Services <ArrowRight className="ml-2 w-5 h-5" />
-              </Link>
+              </a>
             </Button>
             <Button
               size="lg"

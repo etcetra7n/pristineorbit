@@ -49,6 +49,9 @@ export default function Header() {
             <Link href="/technology" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-technology">
               Technology
             </Link>
+            <Link href="/mission" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-mission">
+              Mission
+            </Link>
             <Link href="/about" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-about">
               About
             </Link>
@@ -79,6 +82,9 @@ export default function Header() {
             </Link>
             <Link href="/technology" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-technology">
               Technology
+            </Link>
+            <Link href="/mission" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-mission">
+              Mission
             </Link>
             <Link href="/about" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-about">
               About
