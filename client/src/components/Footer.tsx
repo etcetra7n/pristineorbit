@@ -93,11 +93,11 @@ export default function Footer() {
                   Technology
                 </Link>
               </li>
-              <li>
+              {/*<li>
                 <Link href="/careers" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-careers">
                   Careers
                 </Link>
-              </li>
+              </li>*/}
             </ul>
           </div>
 
