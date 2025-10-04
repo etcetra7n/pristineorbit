@@ -58,24 +58,24 @@ export default function Footer() {
             <h3 className="font-semibold mb-4">Services</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/services#leo" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-leo">
+                <a href="/services#leo" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-leo">
                   LEO Debris Removal
-                </Link>
+                </a>
               </li>
               <li>
-                <Link href="/services#geo" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-geo">
+                <a href="/services#geo" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-geo">
                   GEO Servicing
-                </Link>
+                </a>
               </li>
               <li>
-                <Link href="/services#collision" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-collision">
+                <a href="/services#collision" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-collision">
                   Collision Avoidance
-                </Link>
+                </a>
               </li>
               <li>
-                <Link href="/services#tracking" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-tracking">
+                <a href="/services#tracking" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-tracking">
                   Debris Tracking
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
@@ -84,24 +84,24 @@ export default function Footer() {
             <h3 className="font-semibold mb-4">Company</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/about" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-about">
+                <a href="/about" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-about">
                   About Us
-                </Link>
+                </a>
               </li>
               <li>
-                <Link href="/technology" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-technology">
+                <a href="/technology" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-technology">
                   Technology
-                </Link>
+                </a>
               </li>
               <li>
-                <Link href="/newsroom" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-newsroom">
+                <a href="/newsroom" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-newsroom">
                   Newsroom
-                </Link>
+                </a>
               </li>
               <li>
-                <Link href="/careers" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-careers">
+                <a href="/careers" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-careers">
                   Careers
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
@@ -110,19 +110,19 @@ export default function Footer() {
             <h3 className="font-semibold mb-4">Connect</h3>
             <ul className="space-y-2 text-sm">
               <li>
-                <Link href="/contact" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-contact">
+                <a href="/contact" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-contact">
                   Contact Us
-                </Link>
+                </a>
               </li>
               <li>
-                <Link href="/partners" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-partners">
+                <a href="/partners" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-partners">
                   Partners
-                </Link>
+                </a>
               </li>
               <li>
-                <Link href="/support" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-support">
+                <a href="/support" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-support">
                   Support
-                </Link>
+                </a>
               </li>
             </ul>
           </div>
@@ -131,12 +131,12 @@ export default function Footer() {
         <div className="border-t mt-8 pt-8 flex flex-col sm:flex-row justify-between items-center gap-4 text-sm text-muted-foreground">
           <p>&copy; 2025 OrbitClear. All rights reserved.</p>
           <div className="flex gap-6">
-            <Link href="/privacy" className="hover:text-foreground hover-elevate px-2 py-1 rounded-md" data-testid="link-footer-privacy">
+            <a href="/privacy" className="hover:text-foreground hover-elevate px-2 py-1 rounded-md" data-testid="link-footer-privacy">
               Privacy Policy
-            </Link>
-            <Link href="/terms" className="hover:text-foreground hover-elevate px-2 py-1 rounded-md" data-testid="link-footer-terms">
+            </a>
+            <a href="/terms" className="hover:text-foreground hover-elevate px-2 py-1 rounded-md" data-testid="link-footer-terms">
               Terms of Service
-            </Link>
+            </a>
           </div>
         </div>
       </div>
