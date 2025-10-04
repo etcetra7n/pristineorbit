@@ -55,9 +55,6 @@ export default function Header() {
             <Link href="/about" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-about">
               About
             </Link>
-            <Link href="/newsroom" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-newsroom">
-              Newsroom
-            </Link>
           </nav>
 
           <div className="hidden md:block">

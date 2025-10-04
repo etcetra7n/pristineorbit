@@ -94,11 +94,6 @@ export default function Footer() {
                 </Link>
               </li>
               <li>
-                <Link href="/newsroom" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-newsroom">
-                  Newsroom
-                </Link>
-              </li>
-              <li>
                 <Link href="/careers" className="text-muted-foreground hover:text-foreground hover-elevate px-2 py-1 rounded-md inline-block" data-testid="link-footer-careers">
                   Careers
                 </Link>
