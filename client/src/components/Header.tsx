@@ -11,12 +11,12 @@ export default function Header() {
     <header className="sticky top-0 z-50 bg-background border-b">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
-          <Link href="/" className="flex items-center gap-2" data-testid="link-home">
+          <a href="/" className="flex items-center gap-2" data-testid="link-home">
             <div className="w-10 h-10 bg-primary rounded-md flex items-center justify-center">
               <span className="text-primary-foreground font-bold text-xl"><Sparkles /></span>
             </div>
             <span className="font-bold text-xl">PristineOrbit</span>
-          </Link>
+          </a>
 
           <nav className="hidden md:flex items-center gap-8">
             <div className="relative">
@@ -34,35 +34,35 @@ export default function Header() {
                   onMouseEnter={() => setServicesOpen(true)}
                   onMouseLeave={() => setServicesOpen(false)}
                 >
-                  <Link href="/services#leo" className="block px-4 py-2 text-sm hover-elevate" data-testid="link-leo-cleaning">
+                  <a href="/services#leo" className="block px-4 py-2 text-sm hover-elevate" data-testid="link-leo-cleaning">
                     LEO Debris Removal
-                  </Link>
-                  <Link href="/services#geo" className="block px-4 py-2 text-sm hover-elevate" data-testid="link-geo-servicing">
+                  </a>
+                  <a href="/services#geo" className="block px-4 py-2 text-sm hover-elevate" data-testid="link-geo-servicing">
                     GEO Servicing
-                  </Link>
-                  <Link href="/services#collision" className="block px-4 py-2 text-sm hover-elevate" data-testid="link-collision-avoidance">
+                  </a>
+                  <a href="/services#collision" className="block px-4 py-2 text-sm hover-elevate" data-testid="link-collision-avoidance">
                     Collision Avoidance
-                  </Link>
+                  </a>
                 </div>
               )}
             </div>
-            <Link href="/technology" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-technology">
+            <a href="/technology" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-technology">
               Technology
-            </Link>
-            <Link href="/mission" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-mission">
+            </a>
+            <a href="/mission" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-mission">
               Mission
-            </Link>
-            <Link href="/about" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-about">
+            </a>
+            <a href="/about" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-about">
               About
-            </Link>
-            <Link href="/newsroom" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-newsroom">
+            </a>
+            <a href="/newsroom" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-newsroom">
               Newsroom
-            </Link>
+            </a>
           </nav>
 
           <div className="hidden md:block">
             <Button asChild data-testid="button-contact">
-              <Link href="/contact">Contact Us</Link>
+              <a href="/contact">Contact Us</a>
             </Button>
           </div>
 
@@ -77,24 +77,24 @@ export default function Header() {
 
         {mobileMenuOpen && (
           <div className="md:hidden py-4 space-y-2">
-            <Link href="/services" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-services">
+            <a href="/services" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-services">
               Services
-            </Link>
-            <Link href="/technology" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-technology">
+            </a>
+            <a href="/technology" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-technology">
               Technology
-            </Link>
-            <Link href="/mission" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-mission">
+            </a>
+            <a href="/mission" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-mission">
               Mission
-            </Link>
-            <Link href="/about" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-about">
+            </a>
+            <a href="/about" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-about">
               About
-            </Link>
-            <Link href="/newsroom" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-newsroom">
+            </a>
+            <a href="/newsroom" className="block px-4 py-2 hover-elevate rounded-md" data-testid="link-mobile-newsroom">
               Newsroom
-            </Link>
+            </a>
             <div className="px-4 pt-2">
               <Button asChild className="w-full" data-testid="button-mobile-contact">
-                <Link href="/contact">Contact Us</Link>
+                <a href="/contact">Contact Us</a>
               </Button>
             </div>
           </div>
