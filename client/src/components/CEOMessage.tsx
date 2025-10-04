@@ -1,7 +1,7 @@
 import { Card } from "@/components/ui/card";
 import { Play } from "lucide-react";
 import { useState } from "react";
-import ceoImage from "@assets/generated_images/CEO_mission_control_portrait_c9371e73.png";
+import ceoImage from "@assets/generated_images/CEO_mission_control_portrait_c9371e73_3.jpg";
 
 export default function CEOMessage() {
   const [showVideo, setShowVideo] = useState(false);
