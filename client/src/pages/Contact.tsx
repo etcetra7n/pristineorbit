@@ -82,7 +82,7 @@ export default function Contact() {
 
         <section className="py-20">
           <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid lg:grid-cols-3 gap-8 mb-16">
+            {/*<div className="grid lg:grid-cols-3 gap-8 mb-16">
               {contactInfo.map((info, index) => (
                 <Card key={index} data-testid={`card-contact-info-${index}`}>
                   <CardContent className="pt-8 pb-6">
@@ -98,7 +98,7 @@ export default function Contact() {
                   </CardContent>
                 </Card>
               ))}
-            </div>
+            </div>*/}
 
             <div className="grid lg:grid-cols-2 gap-12">
               <div>
