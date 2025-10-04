@@ -1,7 +1,7 @@
 import { useState } from "react";
 import { Link } from "wouter";
 import { Button } from "@/components/ui/button";
-import { ChevronDown, Menu, X } from "lucide-react";
+import { ChevronDown, Menu, X, Sparkles } from "lucide-react";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
@@ -13,9 +13,9 @@ export default function Header() {
         <div className="flex items-center justify-between h-16">
           <Link href="/" className="flex items-center gap-2" data-testid="link-home">
             <div className="w-10 h-10 bg-primary rounded-md flex items-center justify-center">
-              <span className="text-primary-foreground font-bold text-xl">OC</span>
+              <span className="text-primary-foreground font-bold text-xl"><Sparkles /></span>
             </div>
-            <span className="font-bold text-xl">OrbitClear</span>
+            <span className="font-bold text-xl">PristineOrbit</span>
           </Link>
 
           <nav className="hidden md:flex items-center gap-8">

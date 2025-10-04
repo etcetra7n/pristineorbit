@@ -1,5 +1,5 @@
 import { Link } from "wouter";
-import { Linkedin, Twitter, Youtube, Mail } from "lucide-react";
+import { Linkedin, Twitter, Youtube, Mail, Sparkles } from "lucide-react";
 
 export default function Footer() {
   return (
@@ -9,9 +9,9 @@ export default function Footer() {
           <div>
             <div className="flex items-center gap-2 mb-4">
               <div className="w-10 h-10 bg-primary rounded-md flex items-center justify-center">
-                <span className="text-primary-foreground font-bold text-xl">OC</span>
+                <span className="text-primary-foreground font-bold text-xl px-2"><Sparkles /></span>
               </div>
-              <span className="font-bold text-xl">OrbitClear</span>
+              <span className="font-bold text-xl">PristineOrbit</span>
             </div>
             <p className="text-sm text-muted-foreground mb-4">
               Leading the way in sustainable space operations through advanced debris removal technology.
