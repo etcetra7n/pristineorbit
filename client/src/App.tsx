@@ -10,6 +10,8 @@ import Contact from "@/pages/Contact";
 import Newsroom from "@/pages/Newsroom";
 import NotFound from "@/pages/not-found";
 
+import ScrollToTop from "@/components/ScrollToTop";
+
 function Router() {
   return (
     <Switch>
@@ -28,7 +30,8 @@ function App() {
     <QueryClientProvider client={queryClient}>
       <TooltipProvider>
         <Toaster />
-        <Router />
+  <ScrollToTop />
+  <Router />
       </TooltipProvider>
     </QueryClientProvider>
   );
