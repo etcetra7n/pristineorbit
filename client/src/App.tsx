@@ -10,6 +10,8 @@ import Mission from "@/pages/Mission";
 import Contact from "@/pages/Contact";
 import TechnologyPage from "@/pages/Technology";
 import NotFound from "@/pages/not-found";
+import PrivacyPolicy from "./pages/PrivacyPolicy";
+import TermsOfService from "./pages/TermsOfService";
 
 function Router() {
   return (
@@ -19,6 +21,8 @@ function Router() {
       <Route path="/mission" component={Mission} />
       <Route path="/contact" component={Contact} />
       <Route path="/technology" component={TechnologyPage} />
+      <Route path="/terms" component={TermsOfService} />
+      <Route path="/privacy" component={PrivacyPolicy} />
       <Route component={NotFound} />
     </Switch>
   );
