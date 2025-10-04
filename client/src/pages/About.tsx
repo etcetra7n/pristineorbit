@@ -55,34 +55,19 @@ export default function About() {
           </div>
         </section>
 
-        <section className="py-20">
-          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-            <div className="grid lg:grid-cols-2 gap-12 items-center">
-              <div>
-                <h2 className="text-4xl font-bold mb-6" data-testid="text-our-story-heading">
-                  Our Story
-                </h2>
-                <div className="space-y-4 text-lg text-muted-foreground">
-                  <p>
-                    Founded in 2018 by a team of aerospace engineers, environmental scientists, and space industry veterans, OrbitClear was born from a simple yet urgent realization: space debris poses one of the greatest threats to humanity's future in space.
-                  </p>
-                  <p>
-                    With over 34,000 tracked debris objects larger than 10cm and millions of smaller fragments, the risk of catastrophic collisions grows daily. We recognized that protecting our orbital infrastructure requires more than awareness—it demands action.
-                  </p>
-                  <p>
-                    Today, OrbitClear operates the world's most advanced debris removal systems, combining cutting-edge robotics, autonomous navigation, and multi-orbit capabilities to actively clean space and protect critical satellite infrastructure.
-                  </p>
-                </div>
-              </div>
-              <div>
-                <img
-                  src={teamImage}
-                  alt="OrbitClear team"
-                  className="w-full rounded-lg shadow-xl"
-                  data-testid="img-team"
-                />
-              </div>
-            </div>
+        {/* Space Debris Problem Section */}
+        <section className="py-16 bg-background text-center">
+          <div className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8">
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">“The Final Frontier is Becoming Crowded”</h2>
+            <p className="text-lg md:text-xl mb-4 opacity-90">
+              Space has always been humanity’s next big frontier — but what happens when our highway to the stars gets jammed with traffic? Today, Low Earth Orbit is crowded with thousands of dormant satellites, floating like abandoned cars on a busy road. These ‘space junk’ objects not only threaten future missions but also slow down innovation.
+            </p>
+            <p className="text-lg md:text-xl mb-4 opacity-90">
+              As space exploration and satellite deployment continue to grow at an unprecedented rate, so does the problem of space debris. Millions of pieces of discarded satellites, rocket parts, and other debris now orbit Earth, threatening the safety of vital space infrastructure. If we do nothing, the risk of collisions will only escalate, jeopardizing future missions and the sustainability of space itself.
+            </p>
+            <p className="text-lg md:text-xl opacity-90">
+              But what if we could not only clean up this debris—but also turn it into an opportunity?
+            </p>
           </div>
         </section>
 
@@ -107,29 +92,7 @@ export default function About() {
           </div>
         </section>
 
-        <section className="py-20">
-          <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8">
-            <h2 className="text-4xl font-bold text-center mb-12" data-testid="text-timeline-heading">
-              Our Journey
-            </h2>
-            <div className="space-y-8">
-              {timeline.map((item, index) => (
-                <div key={index} className="flex gap-6" data-testid={`timeline-${index}`}>
-                  <div className="flex-shrink-0">
-                    <div className="w-20 h-20 bg-primary rounded-full flex items-center justify-center">
-                      <span className="text-primary-foreground font-bold text-lg">{item.year}</span>
-                    </div>
-                  </div>
-                  <div className="pt-5">
-                    <p className="text-lg">{item.event}</p>
-                  </div>
-                </div>
-              ))}
-            </div>
-          </div>
-        </section>
-
-        <section className="py-20 bg-chart-2 text-white">
+        {/*<section className="py-20 bg-chart-2 text-white">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-3xl md:text-4xl font-bold mb-6">Join Us in Making Space Sustainable</h2>
             <p className="text-xl mb-8 opacity-95">
@@ -143,7 +106,7 @@ export default function About() {
               View Open Positions
             </a>
           </div>
-        </section>
+        </section>*/}
       </main>
       <Footer />
     </div>

@@ -211,7 +211,7 @@ export default function Contact() {
           </div>
         </section>
 
-        <section className="py-16 bg-muted/30">
+        {/*section className="py-16 bg-muted/30">
           <div className="max-w-4xl mx-auto px-4 sm:px-6 lg:px-8 text-center">
             <h2 className="text-2xl font-bold mb-4">Looking for Career Opportunities?</h2>
             <p className="text-muted-foreground mb-6">
@@ -221,7 +221,7 @@ export default function Contact() {
               <a href="/careers">View Open Positions</a>
             </Button>
           </div>
-        </section>
+        </section>*/}
       </main>
       <Footer />
     </div>
