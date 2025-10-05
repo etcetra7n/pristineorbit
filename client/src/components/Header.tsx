@@ -1,12 +1,13 @@
 import { useState } from "react";
-import { Link } from "wouter";
+import { Link, useLocation  } from "wouter";
 import { Button } from "@/components/ui/button";
 import { ChevronDown, Menu, X, Sparkles } from "lucide-react";
+import { s } from "node_modules/vite/dist/node/types.d-aGj9QkWt";
 
 export default function Header() {
   const [mobileMenuOpen, setMobileMenuOpen] = useState(false);
   const [servicesOpen, setServicesOpen] = useState(false);
-
+  const [, navigate] = useLocation();
   return (
     <header className="sticky top-0 z-50 bg-background border-b">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
@@ -18,15 +19,15 @@ export default function Header() {
             <span className="font-bold text-xl">PristineOrbit</span>
           </Link>
 
-          <nav className="hidden md:flex items-center gap-8">
-            <div className="relative">
+          <nav className="hidden md:flex items-center gap-7 mx-2">
+            {/*<div className="relative">
               <button
                 className="flex items-center gap-1 text-foreground hover-elevate px-3 py-2 rounded-md"
                 onMouseEnter={() => setServicesOpen(true)}
                 onMouseLeave={() => setServicesOpen(false)}
                 data-testid="button-services-menu"
               >
-                Services <ChevronDown className="w-4 h-4" />
+                Services
               </button>
               {servicesOpen && (
                 <div
@@ -45,7 +46,22 @@ export default function Header() {
                   </Link>
                 </div>
               )}
-            </div>
+            </div>*/}
+            <a
+                href="/#services"
+                onClick={e => {
+                  e.preventDefault();
+                  navigate("/");
+                  setTimeout(() => {
+                    const el = document.getElementById("services");
+                    if (el) el.scrollIntoView({ behavior: "smooth" });
+                  }, 100);
+                }}
+                className="text-foreground hover-elevate px-3 py-2 rounded-md"
+                data-testid="link-technology"
+              >
+                Services
+              </a>
             <Link href="/technology" className="text-foreground hover-elevate px-3 py-2 rounded-md" data-testid="link-technology">
               Technology
             </Link>
